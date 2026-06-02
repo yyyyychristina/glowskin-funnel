@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header class="nav">
+  <div class="logo">Checkout</div>
+</header>
+
+<section class="checkout">
+
+  <h2>Complete Your Order</h2>
+
+  <div class="box">
+    <p>GlowSkin Serum</p>
+    <p>$29.99</p>
+  </div>
+
+  <input placeholder="Full Name"/>
+  <input placeholder="Address"/>
+  <input placeholder="Email"/>
+
+  <button class="cta-primary"
+    onclick="track('purchase'); window.location.href='thankyou.html'">
+    Place Order
+  </button>
+
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
